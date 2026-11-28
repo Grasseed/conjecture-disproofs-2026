@@ -1,0 +1,16 @@
+name = "conjecture_disproofs_2026"
+defaultTargets = ["ConjectureDisproofs"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "ConjectureDisproofs"
+globs = ["ConjectureDisproofs", "ConjectureDisproofs.+"]
